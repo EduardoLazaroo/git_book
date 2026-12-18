@@ -1,4 +1,25 @@
-# GitHub Academy: Guia do Curso
+# GitHub Academy — Guia prático de Git e GitHub
+
+Material didático em 23 blocos para quem está tendo o primeiro contato com Git e GitHub, usando um pequeno site em HTML e CSS como laboratório.
+
+![Markdown](https://img.shields.io/badge/conte%C3%BAdo-Markdown-000000?logo=markdown)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github)
+![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
+
+> Contexto: apostila produzida em 2026 para aulas do curso técnico em Desenvolvimento de Sistemas, organizada como um passo a passo que o aluno segue no próprio computador.
+
+## Sobre
+
+O guia parte de um problema conhecido — pastas como `trabalho_final_v2_agora_vai.zip` — e leva o estudante, um comando por vez, do `git init` até branches, conflitos e Pull Requests. Cada bloco tem objetivo, explicação curta, passo prático e uma seção de verificação para o aluno comparar o resultado.
+
+O laboratório é o site **GitHub Academy** (pasta `projeto/`), que o aluno cria no Bloco 04 e vai alterando, versionando e publicando ao longo do curso.
+
+| Desktop | Celular |
+|---|---|
+| ![Site do laboratório](docs/screenshots/01-projeto-laboratorio.png) | ![Site do laboratório no celular](docs/screenshots/02-projeto-laboratorio-mobile.png) |
+
+---
 
 Bem-vindo(a)! Este material foi feito para o seu primeiro contato com Git e GitHub. Você não precisa decorar comandos: precisa entender o que está acontecendo, praticar com calma e conferir o resultado a cada etapa.
 
@@ -84,11 +105,43 @@ git_book/
 ├── 03-configurando-o-git.md
 ├── 04-criando-nosso-primeiro-projeto.md
 ├── ... (até o bloco 23)
-└── projeto/
-    ├── index.html                         <- Página do laboratório
-    └── style.css                          <- Estilos da página
+├── projeto/
+│   ├── index.html                         <- Página do laboratório
+│   └── style.css                          <- Estilos da página
+└── docs/screenshots/                      <- Capturas usadas neste README
 ```
+
+## Como usar este material
+
+Não há nada para instalar além do Git e de um editor. Para estudar:
+
+```bash
+git clone https://github.com/EduardoLazaroo/git_book.git
+cd git_book
+```
+
+Leia os blocos em ordem (no próprio GitHub ou no VS Code com a pré-visualização de Markdown). Para ver o site do laboratório, abra `projeto/index.html` no navegador ou sirva a pasta:
+
+```bash
+python3 -m http.server 8000   # abra http://localhost:8000/projeto/
+```
+
+### Tecnologias
+
+| Item | Uso |
+|---|---|
+| Markdown | Conteúdo dos 23 blocos |
+| Git e GitHub | Assunto do curso e ambiente das práticas |
+| HTML5 e CSS3 | Site de laboratório em `projeto/` |
 
 ---
 
 > Comece pelo [Bloco 01: O que é Git?](01-o-que-e-git.md). Ao terminar cada bloco, volte aqui para localizar o próximo.
+
+## Autor
+
+**Eduardo Lázaro** — [GitHub](https://github.com/EduardoLazaroo) · [LinkedIn](https://www.linkedin.com/in/eduardo-lazaro666/)
+
+## Licença
+
+Distribuído sob a licença MIT. Veja [LICENSE](LICENSE).
